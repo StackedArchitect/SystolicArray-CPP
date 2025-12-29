@@ -279,7 +279,3 @@ After running the physical design flow, reports are generated in:
 ## License
 
 This project includes components licensed under the Apache License 2.0 (NVIDIA MatchLib components).
-
----
-
-_This project was developed for VLSI design coursework (CS148/248)._
